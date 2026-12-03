@@ -5,7 +5,7 @@ Now we had support rdk 9.1
 
 ## Introduction
 
-This sample project works with the  `Foxit PDF SDK for iOS 9.1` and is a direct port of the `CompletePdfViewer.xxx`  sample project included in the RDK.
+This sample project works with the  `Foxit PDF SDK for iOS` and is a direct port of the `CompletePdfViewer.xxx`  sample project included in the RDK.
 
 ## Installation
 
@@ -17,7 +17,7 @@ This sample project works with the  `Foxit PDF SDK for iOS 9.1` and is a direct 
 
 3: Select the `Browse` tab, search for `Foxit.iOS`, `Foxit.iOS.UIExtensions` and`Foxit.iOS.Scanning.UI`install.
 
-4: If you do not already have a valid Foxit license key, please download `foxitpdfsdk_(version_no)_ios.zip` from [https://developers.foxitsoftware.com/pdf-sdk/ios/](https://developers.foxitsoftware.com/pdf-sdk/ios/) to get the key.
+4: If you do not already have a valid Foxit license key, please download `foxitpdfsdk_(version_no)_ios.zip` from [https://developers.foxit.com/products/ios/](https://developers.foxit.com/products/ios/) to get the key.
 
 5: unzip the `foxitpdfsdk_(version_no)_ios.zip`,and enter the `libs` directory,copy the following files  into the `foxit_xamarin_ios/libs` directory:
 
@@ -30,7 +30,7 @@ This sample project works with the  `Foxit PDF SDK for iOS 9.1` and is a direct 
 
 1: If you have already add NuGet `Foxit.iOS`, `Foxit.iOS.UIExtensions`and`Foxit.iOS.Scanning.UI`, please remove them first
 
-2: Download `foxitpdfsdk_(version_no)_ios.zip` from [https://developers.foxitsoftware.com/pdf-sdk/ios/](https://developers.foxitsoftware.com/pdf-sdk/ios/)
+2: Download `foxitpdfsdk_(version_no)_ios.zip` from [https://developers.foxit.com/products/ios/](https://developers.foxit.com/products/ios/)
 
 3: unzip the `foxitpdfsdk_(version_no)_ios.zip`,and enter the `libs` directory,copy the following files  into the `foxit_xamarin_ios/libs` directory:
 
@@ -53,7 +53,7 @@ This sample project works with the  `Foxit PDF SDK for iOS 9.1` and is a direct 
 
 ## How to update api definition
 Download[objective-sharpie](https://docs.microsoft.com/en-us/xamarin/cross-platform/macios/binding/objective-sharpie/releases/)
-1. Download `foxitpdfsdk_(version_no)_ios.zip` from [https://developers.foxitsoftware.com/pdf-sdk/ios/](https://developers.foxitsoftware.com/pdf-sdk/ios/)
+1. Download `foxitpdfsdk_(version_no)_ios.zip` from [https://developers.foxit.com/products/ios/](https://developers.foxit.com/products/ios/)
 2. Unzip the `foxitpdfsdk_(version_no)_ios.zip`,and enter the `libs` directory,copy the following files  into the `foxit_xamarin_ios/libs` directory:
 3. Modify the native to the Xcode SDK version
 ```ruby

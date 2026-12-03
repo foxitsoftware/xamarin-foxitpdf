@@ -1,6 +1,6 @@
 Copyright (C) 2003-2025  Foxit Software Incorporated.
 
-https://developers.foxitsoftware.com/pdf-sdk/android/
+https://developers.foxit.com/products/android/
 
 Developers should purchase licenses to use Foxit PDF SDK in their solutions. Licenses grant
 developers permission to release their apps which utilize Foxit PDF SDK. However, users are

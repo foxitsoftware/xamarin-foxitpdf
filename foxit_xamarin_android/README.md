@@ -39,7 +39,7 @@ you much time.
   -  Then select the Browse tab, search for `Foxit.Android`, `Foxit.Android.UIExtensions` and install them.  
   
      ![screenshot2](./Screenshot/screenshot2.jpg)
-   -  Get key. If you do not already have a valid Foxit license key, please download `foxitpdfsdk_(version_no)_android.zip` from [https://developers.foxitsoftware.com/pdf-sdk/android/](https://developers.foxitsoftware.com/pdf-sdk/android/) to get the key.  
+   -  Get key. If you do not already have a valid Foxit license key, please download `foxitpdfsdk_(version_no)_android.zip` from [https://developers.foxit.com/products/android/](https://developers.foxit.com/products/android/) to get the key.  
    
    After finishing the above steps, the References of your project will look like:  
    ![screenshot3](./Screenshot/screenshot3.jpg)  
@@ -336,7 +336,7 @@ sample app has some basic PDF features, such as zooming in/out and page turning.
 
 ## How to run the complete_pdf_viewer
 
-1: Download `foxitpdfsdk_(version_no)_android.zip` from [https://developers.foxitsoftware.com/pdf-sdk/android/](https://developers.foxitsoftware.com/pdf-sdk/android/), then unzip the `foxitpdfsdk_(version_no)_android.zip`, and enter the `libs` directory,copy the following files into the `foxit_xamarin_android/libs` directory:  
+1: Download `foxitpdfsdk_(version_no)_android.zip` from [https://developers.foxit.com/products/android/](https://developers.foxit.com/products/android/), then unzip the `foxitpdfsdk_(version_no)_android.zip`, and enter the `libs` directory,copy the following files into the `foxit_xamarin_android/libs` directory:  
 
 * `rdk_key.txt`
 * `rdk_sn.txt`  
@@ -386,7 +386,7 @@ Suggestion: add 'tools:replace="android:theme"' to <application> element at Andr
 ```  
  
 ## More
-For more usage of xamarin, you can refer to  `foxitpdfsdk_(version_no)_android\docs\developer_guide_android.pdf` the section 9.3 . the `foxitpdfsdk_(version_no)_android.zip` can download from [https://developers.foxitsoftware.com/pdf-sdk/android/](https://developers.foxitsoftware.com/pdf-sdk/android/)  
+For more usage of xamarin, you can refer to  `foxitpdfsdk_(version_no)_android\docs\developer_guide_android.pdf` the section 9.3 . the `foxitpdfsdk_(version_no)_android.zip` can download from [https://developers.foxit.com/products/android/](https://developers.foxit.com/products/android/)  
 
   
 ## License

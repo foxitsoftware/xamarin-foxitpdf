@@ -8,7 +8,7 @@
     <Target Name="_UIextensionsDynamicesolveNativeReferences" BeforeTargets="ResolveNativeReferences">
         <PropertyGroup>
             <_UIextensionsDynamicXCFArch Condition="'$(_PlatformName)' == 'iOS' And '$(_SdkIsSimulator)' == 'False'">ios-arm64</_UIextensionsDynamicXCFArch>
-            <_UIextensionsDynamicXCFArch Condition="'$(_PlatformName)' == 'iOS' And '$(_SdkIsSimulator)' == 'True'">ios-x86_64-simulator</_UIextensionsDynamicXCFArch>
+            <_UIextensionsDynamicXCFArch Condition="'$(_PlatformName)' == 'iOS' And ('$(_SdkIsSimulator)' == 'True' Or '$(_SdkIsSimulator)' == 'true' Or $(RuntimeIdentifier.Contains('iossimulator')))">ios-arm64_x86_64-simulator</_UIextensionsDynamicXCFArch>
             <_UIextensionsDynamicXCFArch Condition="'$(_PlatformName)' == 'MacCatalyst'">ios-x86_64-maccatalyst</_UIextensionsDynamicXCFArch>
         </PropertyGroup>
         <RemoveDir Directories="$(_UIextensionsDynamicExpandNativeReferencesPath)" ContinueOnError="True"/>

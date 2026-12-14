@@ -9,7 +9,7 @@
 
         <PropertyGroup>
             <_FoxitPDFScanUIXCFArch Condition="'$(_PlatformName)' == 'iOS' And '$(_SdkIsSimulator)' == 'False'">ios-arm64</_FoxitPDFScanUIXCFArch>
-            <_FoxitPDFScanUIXCFArch Condition="'$(_PlatformName)' == 'iOS' And '$(_SdkIsSimulator)' == 'True'">ios-x86_64-simulator</_FoxitPDFScanUIXCFArch>
+            <_FoxitPDFScanUIXCFArch Condition="'$(_PlatformName)' == 'iOS' And ('$(_SdkIsSimulator)' == 'True' Or '$(_SdkIsSimulator)' == 'true' Or $(RuntimeIdentifier.Contains('iossimulator')))">ios-arm64_x86_64-simulator</_FoxitPDFScanUIXCFArch>
         </PropertyGroup>
 
         <RemoveDir Directories="$(_FoxitPDFScanUIExpandNativeReferencesPath)" ContinueOnError="True"/>

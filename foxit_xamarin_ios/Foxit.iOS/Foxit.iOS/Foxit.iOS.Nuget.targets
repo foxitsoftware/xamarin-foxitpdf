@@ -8,7 +8,7 @@
     <Target Name="_FoxitRDKResolveNativeReferences" BeforeTargets="ResolveNativeReferences">
         <PropertyGroup>
             <_FoxitRDKXCFArch Condition="'$(_PlatformName)' == 'iOS' And '$(_SdkIsSimulator)' == 'False'">ios-arm64</_FoxitRDKXCFArch>
-            <_FoxitRDKXCFArch Condition="'$(_PlatformName)' == 'iOS' And '$(_SdkIsSimulator)' == 'True'">ios-x86_64-simulator</_FoxitRDKXCFArch>
+            <_FoxitRDKXCFArch Condition="'$(_PlatformName)' == 'iOS' And ('$(_SdkIsSimulator)' == 'True' Or '$(_SdkIsSimulator)' == 'true' Or $(RuntimeIdentifier.Contains('iossimulator')))">ios-arm64_x86_64-simulator</_FoxitRDKXCFArch>
             <_FoxitRDKXCFArch Condition="'$(_PlatformName)' == 'MacCatalyst'">ios-x86_64-maccatalyst</_FoxitRDKXCFArch>
         </PropertyGroup>
 

@@ -20,7 +20,7 @@
 					<key>UISceneConfigurationName</key>
 					<string>Default Configuration</string>
 					<key>UISceneDelegateClassName</key>
-					<string>CompletePdfViewer.SceneDelegate</string>
+					<string>SceneDelegate</string>
 				</dict>
 			</array>
 		</dict>

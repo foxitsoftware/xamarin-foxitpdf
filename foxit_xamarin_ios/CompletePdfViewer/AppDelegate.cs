@@ -94,6 +94,29 @@ namespace CompletePdfViewer
         }
 
 
+        // Result of FSLibrary.Initialize, so the scene delegate can decide
+        // which root view controller to create.
+        public static FSErrorCode? LicenseResult { get; private set; }
+
+        // Creates the root view controller after the license check. Called from
+        // SceneDelegate (iOS 27 scene lifecycle) or FinishedLaunching (older OS).
+        public static UIViewController CreateRootViewController()
+        {
+            if (LicenseResult != FSErrorCode.Success)
+            {
+                return new UIViewController();
+            }
+            return new ViewController();
+        }
+
+        private void ShowLicenseError(UIViewController vc)
+        {
+            string errMsg = "Invalid license";
+            UIAlertController alert = UIAlertController.Create("Check License", errMsg, UIAlertControllerStyle.Alert);
+            alert.AddAction(UIAlertAction.Create("OK", UIAlertActionStyle.Default, null));
+            vc.PresentViewController(alert, true, null);
+        }
+
         public override bool FinishedLaunching(UIApplication application, NSDictionary launchOptions)
         {
 
@@ -109,6 +132,7 @@ namespace CompletePdfViewer
 
             // Initialize the library
             var eRet = FSLibrary.Initialize(sn, key);
+            LicenseResult = eRet;
             if (FSErrorCode.Success != eRet)
             {
 
@@ -120,11 +144,7 @@ namespace CompletePdfViewer
                 // make the window visible
                 Window.MakeKeyAndVisible();
 
-
-                string errMsg = "Invalid license";
-                UIAlertController alert = UIAlertController.Create("Check License", errMsg, UIAlertControllerStyle.Alert);
-                alert.AddAction(UIAlertAction.Create("OK", UIAlertActionStyle.Default, null));
-                vc.PresentViewController(alert, true, null);
+                ShowLicenseError(vc);
 
                 return false;
             }
